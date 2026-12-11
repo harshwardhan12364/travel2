@@ -1,0 +1,17 @@
+# Environment files can contain credentials. Keep templates tracked.
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Local environment and generated files
+backend/.venv/
+**/__pycache__/
+**/*.py[cod]
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.log
